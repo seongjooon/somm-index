@@ -1,0 +1,1734 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T03:17:26.553Z",
+  "skills": [
+    {
+      "id": "anthropics/brand-guidelines",
+      "name": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/brand-guidelines",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "ee4066e345f626e3d5217c28d62a80900014879026b6b6b7253d53d1387bb2ee"
+    },
+    {
+      "id": "anthropics/academy-guide",
+      "name": "academy-guide",
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions about artifacts, projects, skills, plugins, connectors, MCP; requests about rolling Claude out to a team, class, or organization; and any ask for training materials, onboarding content, or learning resources. Use it when the user is learning how to use a feature or product — not when they are mid-task and just want the task done. This skill composes with other skills: after consulting product documentation to answer how a Claude feature works, also check here for a matching course or tutorial — a docs-grounded answer and an Academy recommendation belong together. Only recommend on a strong match; never invent Academy content.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/academy-guide",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "c729d9c4512a0e1185f1a03ccef1c2cb923b2ebeceaff12c31f700b87706c978"
+    },
+    {
+      "id": "anthropics/algorithmic-art",
+      "name": "algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/algorithmic-art",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "85ccbdd7eac89b438394e995795ca3fb52172cc82bef8dcedde18ec45dc684fb"
+    },
+    {
+      "id": "anthropics/canvas-design",
+      "name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/canvas-design",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "54a1c9883d0a1e471160d45caf6a20fa2fe8ad15cf4cea14a52cad8ca11b4072"
+    },
+    {
+      "id": "anthropics/discernment-nudge",
+      "name": "discernment-nudge",
+      "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questions, each tied to something specific in what you just produced, that help the user check key facts, probe the reasoning or assumptions, and notice missing context. Do this at most once per conversation. Skip it when the user asked a trivial how-to or simple lookup, wants a purely educational explanation, asked you only to format, convert, or assemble a file from content they provided, is writing code they will run, is doing creative writing or casual chat, or already asked you to double-check, cite, or review — the skill file explains these boundaries and the exact output format.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/discernment-nudge",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "6533954c7b19b83a316564e605679f88f82a4d58a00af5eacae53f13da3b84f0"
+    },
+    {
+      "id": "anthropics/doc-coauthoring",
+      "name": "doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/doc-coauthoring",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "30d34345e4cb0974714f1d6c7ed0d39ebd4c521bbf4e5abb74d2a606c4c0b85b"
+    },
+    {
+      "id": "anthropics/docx",
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/docx",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "ba92d032ca8145387035121c51d1163088d55094374d3aa061b591250dd13e35"
+    },
+    {
+      "id": "anthropics/claude-api",
+      "name": "claude-api",
+      "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.\nTRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).\nSKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/claude-api",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "436ebec8f59ad9eecc3bea72662fa906115498803157abb9f13587cd354063b5"
+    },
+    {
+      "id": "anthropics/frontend-design",
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/frontend-design",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "4d474c5b5d6170098b8a0a35f20dd26a6939d47c7f4e3a01fc2fadbc6124cefd"
+    },
+    {
+      "id": "anthropics/internal-comms",
+      "name": "internal-comms",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/internal-comms",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "ad3ee4a13eb714ca17c2a323d2951ed651f99e4567448c35388b6533da157e4c"
+    },
+    {
+      "id": "anthropics/mcp-builder",
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/mcp-builder",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "b3601fdc197ee43817b84e61194cab4b55963d95f0386fd0da486699a9ac93fa"
+    },
+    {
+      "id": "anthropics/pdf",
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/pdf",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "202db04dda70973966aaadaddd51b7c06899b52f680269babc210863bb6155c7"
+    },
+    {
+      "id": "anthropics/skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/skill-creator",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "ead9d7f56b16403cfd88d900a5bec49f9d6b6a5610561dce9d1878d3c44ddeab"
+    },
+    {
+      "id": "anthropics/pptx",
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/pptx",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "a321b13404200382d38116bbb003749d18f982191957cd0889d6d60503467c36"
+    },
+    {
+      "id": "anthropics/slack-gif-creator",
+      "name": "slack-gif-creator",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\"",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/slack-gif-creator",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "00a30442db89af5442446393d586901f82f5b6e624f1e111dfe26952f03ef71c"
+    },
+    {
+      "id": "anthropics/theme-factory",
+      "name": "theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/theme-factory",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "fd37327265d309d7c0b2126fb1f8de5e41c827980f96400846b26dc06f5283b5"
+    },
+    {
+      "id": "anthropics/web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/web-artifacts-builder",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "1518390fa926c8719527bc0d90c2d07cb0a461d45134f163c098a0d9836e570a"
+    },
+    {
+      "id": "anthropics/webapp-testing",
+      "name": "webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/webapp-testing",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "2bfede05dfa45a7b2471ab9fa26c63d380443cb03598fbb27816724796ec768c"
+    },
+    {
+      "id": "anthropics/xlsx",
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/xlsx",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "c35cd8c455657304858a4c4a3fa9478d5ecf7048bca42ff8914cdddcc71d3515"
+    },
+    {
+      "id": "anthropics/template",
+      "name": "template-skill",
+      "description": "Replace with description of the skill and when Claude should use it.",
+      "source": "claude-official",
+      "repoUrl": "https://github.com/anthropics/skills.git",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "template",
+      "stars": 210612,
+      "pushedAt": "2026-12-17T21:38:31Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 210612
+        }
+      ],
+      "agents": [
+        "claude"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "e67c27d8b8f72ce50cdb71f9e239d2a83fc52e91724af638b35dbc9c1f2ad188"
+    },
+    {
+      "id": "openai/aspnet-core",
+      "name": "aspnet-core",
+      "description": "Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication, authorization, testing, performance, deployment, or ASP.NET Core upgrades.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/aspnet-core",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "b0aefd1bc37cc1cc49db71fb06708f601b47e9908201c821fb45b680c485d22c"
+    },
+    {
+      "id": "openai/chatgpt-apps",
+      "name": "chatgpt-apps",
+      "description": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/chatgpt-apps",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "331e049f683189709eee1d037299fae7e8a62c5dbf8e2751ce72aac4fddfd7ff"
+    },
+    {
+      "id": "openai/cli-creator",
+      "name": "cli-creator",
+      "description": "Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/cli-creator",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "C",
+      "contentHash": "6bfdb50c9b987504974b1c1d499c0c74a198a416ae6cfaec1a75883433d0d053"
+    },
+    {
+      "id": "openai/cloudflare-deploy",
+      "name": "cloudflare-deploy",
+      "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/cloudflare-deploy",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "f647db11e46794604cf00fdd096f36d061572b7a66f4466b13bba006d861b950"
+    },
+    {
+      "id": "openai/define-goal",
+      "name": "define-goal",
+      "description": "Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intention into a quantitative outcome. Use this skill for goal creation and goal refinement only; it does not manage durable snapshots, decision logs, or long-running execution artifacts.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/define-goal",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "d5f5de55cc8dd2b8df313ea20a23478b357939f0bdf3b4fe2c5d6c17f0350300"
+    },
+    {
+      "id": "openai/figma-code-connect-components",
+      "name": "figma-code-connect-components",
+      "description": "Connects Figma design components to code components using Code Connect mapping tools. Use when user says \"code connect\", \"connect this component to code\", \"map this component\", \"link component to code\", \"create code connect mapping\", or wants to establish mappings between Figma designs and code implementations. For canvas writes via `use_figma`, use `figma-use`.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-code-connect-components",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "69f5a4b86e5bebada924b8d0eab64cb16cb31d63d9d14ff036c3517ffc2b8bbc"
+    },
+    {
+      "id": "openai/figma-create-design-system-rules",
+      "name": "figma-create-design-system-rules",
+      "description": "Generates custom design system rules for the user's codebase. Use when user says \"create design system rules\", \"generate rules for my project\", \"set up design rules\", \"customize design system guidelines\", or wants to establish project-specific conventions for Figma-to-code workflows. Requires Figma MCP server connection.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-create-design-system-rules",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "2e3fdb2e7928bc0efc1bd507173a199763537e86fc5986a586640ea4235fc9f9"
+    },
+    {
+      "id": "openai/figma-create-new-file",
+      "name": "figma-create-new-file",
+      "description": "Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan resolution via whoami if needed. Usage — /figma-create-new-file [editorType] [fileName] (e.g. /figma-create-new-file figjam My Whiteboard)",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-create-new-file",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "6ada2628eba14c4915fb4355b55076715910ab55076915e6b1f0fe49f6629d29"
+    },
+    {
+      "id": "openai/figma-generate-design",
+      "name": "figma-generate-design",
+      "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take this app/page and build it in Figma', 'create a screen', 'build a landing page in Figma', 'update the Figma screen to match code'. This is the preferred workflow skill whenever the user wants to build or update a full page, screen, or view in Figma from code or a description. Discovers design system components, variables, and styles via search_design_system, imports them, and assembles screens incrementally section-by-section using design system tokens instead of hardcoded values.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-generate-design",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "60ddca072112f619253bfead8ea334f5c65ae2379ef26ce14f82dafff17e6ab5"
+    },
+    {
+      "id": "openai/figma-generate-library",
+      "name": "figma-generate-library",
+      "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. This skill teaches WHAT to build and in WHAT ORDER — it complements the `figma-use` skill which teaches HOW to call the Plugin API. Both skills should be loaded together.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-generate-library",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "9d2888ab7cb0792561f8a69808e28bee18d3f99c2747aac597a1729b35c2d86b"
+    },
+    {
+      "id": "openai/figma-implement-design",
+      "name": "figma-implement-design",
+      "description": "Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code from Figma files, when user mentions \"implement design\", \"generate code\", \"implement component\", provides Figma URLs, or asks to build components matching Figma specs. For Figma canvas writes via `use_figma`, use `figma-use`.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-implement-design",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "d4adcdc81fcb21f555171c84e8f8f9a5e00ba7dab2f67c57ae2c8e27f73ca489"
+    },
+    {
+      "id": "openai/figma-use",
+      "name": "figma-use",
+      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context — e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to properties, or inspect file structure programmatically.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma-use",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "e5ddb71562c301195838a44dd9729726243e9347e13a7e74ed5953e7b3eae1cc"
+    },
+    {
+      "id": "openai/figma",
+      "name": "figma",
+      "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/figma",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "fd6e5ab0855c710e8b8ab0e1aa87b074606948cd1e0c4a8b23ff3c7ceb7590e6"
+    },
+    {
+      "id": "openai/gh-address-comments",
+      "name": "gh-address-comments",
+      "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-address-comments",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "f78d9d35a8543049285221f09ea6c652740de22de64843edd846f2ef58a0a107"
+    },
+    {
+      "id": "openai/gh-fix-ci",
+      "name": "gh-fix-ci",
+      "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the details URL.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-fix-ci",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "4cd4d47715dc80685af0883470598a3cda555762a8fc89c4a37b819c646fa418"
+    },
+    {
+      "id": "openai/hatch-pet",
+      "name": "hatch-pet",
+      "description": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a lightweight-worker Codex pet workflow, a non-pixel custom pet style, a prospect or company mascot pet, or a full 8x9 animated pet atlas with transparent unused cells, QA contact sheets, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/hatch-pet",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "20a42f63cac4a889d6b282448fd9d0f6fbe24828691fabbe978d75a15c5e4740"
+    },
+    {
+      "id": "openai/jupyter-notebook",
+      "name": "jupyter-notebook",
+      "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/jupyter-notebook",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "0a2dd81bde2ad431e94c981b7036f4efa0a57d51460a88136b0fe2a3472f0b9f"
+    },
+    {
+      "id": "openai/linear",
+      "name": "linear",
+      "description": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/linear",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "C",
+      "contentHash": "3d113e3e10bbdb4053e9e4d6ceac93986584276dd767f01cc0edc3f0ae8d5840"
+    },
+    {
+      "id": "openai/migrate-to-codex",
+      "name": "migrate-to-codex",
+      "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/migrate-to-codex",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "C",
+      "contentHash": "98b26b8ef4564e554b287ca40e5b7a34ffe6503f739d95b6acb07144c07f4e06"
+    },
+    {
+      "id": "openai/netlify-deploy",
+      "name": "netlify-deploy",
+      "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/netlify-deploy",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "749d6055366198ee35d7c1ddf52d4b16e6270c5cfdf150e36e671b68f48312d6"
+    },
+    {
+      "id": "openai/notion-knowledge-capture",
+      "name": "notion-knowledge-capture",
+      "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-knowledge-capture",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "cb2cc7826233ff0a43962446af1b87686aee09d36c6cd0fe065dcc032fce647a"
+    },
+    {
+      "id": "openai/notion-meeting-intelligence",
+      "name": "notion-meeting-intelligence",
+      "description": "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-meeting-intelligence",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "d518480a32dff89459ec22cf04e258ef5c14a28d6b9dc29980537ae10f568ecd"
+    },
+    {
+      "id": "openai/notion-research-documentation",
+      "name": "notion-research-documentation",
+      "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-research-documentation",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "66150e54764eac2e1dd62514a83e7fdcae83c77359265b7d0966fd68df4eeb27"
+    },
+    {
+      "id": "openai/notion-spec-to-implementation",
+      "name": "notion-spec-to-implementation",
+      "description": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/notion-spec-to-implementation",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "e72bbc6d9f1f1025d67eea55977d515e4d337edf83f2f0adc7ae179a267b7f65"
+    },
+    {
+      "id": "openai/skills/skills/.curated/openai-docs",
+      "name": "openai-docs",
+      "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/openai-docs",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "62a6b18c777504c5d24d5449e405a28a4f61089e36eb56fda550b4b006986325"
+    },
+    {
+      "id": "openai/pdf",
+      "name": "pdf",
+      "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/pdf",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "bf313ffc7f028d9e7e00b98ab7130b8c6c0d6360e8a46de74feb13c450fe4832"
+    },
+    {
+      "id": "openai/playwright-interactive",
+      "name": "playwright-interactive",
+      "description": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/playwright-interactive",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "9cb54b1165628506e7c9b13a175a477f757b15bc97f3d480e7aaa8c88ad25a59"
+    },
+    {
+      "id": "openai/playwright",
+      "name": "playwright",
+      "description": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/playwright",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "8a01b2cc8397cd52d854768faccffa2508153f340e115bbc7b6515caebe6b832"
+    },
+    {
+      "id": "openai/render-deploy",
+      "name": "render-deploy",
+      "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/render-deploy",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "1bd0f8f7b28fc9f51bc5d2304bb08f8635bd4165d792cdb2dd9d87950d67c942"
+    },
+    {
+      "id": "openai/screenshot",
+      "name": "screenshot",
+      "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/screenshot",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "1270cdd5fa674c13c62263147c615bf024cca28f767f52919455367e4555104f"
+    },
+    {
+      "id": "openai/security-best-practices",
+      "name": "security-best-practices",
+      "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-best-practices",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "9ae35533b0c5387be6b56aa93f4a7c135394d485812a049c7b6ec673c6e1b539"
+    },
+    {
+      "id": "openai/security-threat-model",
+      "name": "security-threat-model",
+      "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-threat-model",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "d84bb892cf983926c133c35b1933b0b13eadce661c94f9aae45253883405c8c4"
+    },
+    {
+      "id": "openai/security-ownership-map",
+      "name": "security-ownership-map",
+      "description": "Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. Trigger only when the user explicitly wants a security-oriented ownership or bus-factor analysis grounded in git history (for example: orphaned sensitive code, security maintainers, CODEOWNERS reality checks for risk, sensitive hotspots, or ownership clusters). Do not trigger for general maintainer lists or non-security ownership questions.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-ownership-map",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "0ab00a370592e97fc71a553de6d2da6e0d839ba20b055719a8f83ca9709527f7"
+    },
+    {
+      "id": "openai/sentry",
+      "name": "sentry",
+      "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/sentry",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "33c9dfcd2fae09d2bfe69c1311f7c4bc9ae735644636e0a7d8bd17ccc178a16a"
+    },
+    {
+      "id": "openai/speech",
+      "name": "speech",
+      "description": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in voices and require `OPENAI_API_KEY` for live calls. Custom voice creation is out of scope.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/speech",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "f94ebede8c1a80abfae198f08f2fd4d6971ade360cfd1c5043a4f1fda9bda575"
+    },
+    {
+      "id": "openai/vercel-deploy",
+      "name": "vercel-deploy",
+      "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/vercel-deploy",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "13bc54786ad855d7c9e57384525dbfa7f6a5e08eac5b2a7b7d9b7adeecd64c03"
+    },
+    {
+      "id": "openai/transcribe",
+      "name": "transcribe",
+      "description": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/transcribe",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "275f872bbdb55f0a18b367846d62e2aba2d47f3696451d853e1cb115c81f07ee"
+    },
+    {
+      "id": "openai/winui-app",
+      "name": "winui-app",
+      "description": "Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use when creating a brand new app, preparing a machine for WinUI, reviewing, refactoring, planning, troubleshooting, environment-checking, or setting up WinUI 3 XAML, controls, navigation, windowing, theming, accessibility, responsiveness, performance, deployment, or related Windows app design and development work.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/winui-app",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "e6f089126a5da372b3bc8582a49819d5338db5f78fe8542f1aa2f6f379b8d872"
+    },
+    {
+      "id": "openai/yeet",
+      "name": "yeet",
+      "description": "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/yeet",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": false,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "072baaf3c5fc72afcd8e1feb5111ca4edd14dbd105273884bfb4e763fb7d5687"
+    },
+    {
+      "id": "openai/skills/skills/.system/openai-docs",
+      "name": "openai-docs",
+      "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.system/openai-docs",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "73acad9e2709a5b106a145096bad403dce8528ccaf83b1d076a3a478b8971304"
+    },
+    {
+      "id": "openai/imagegen",
+      "name": "imagegen",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.system/imagegen",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "b9806d8b16322f64d8427816f23cfa79e9924772446b1a1c8ea5d6f243d2e9bc"
+    },
+    {
+      "id": "openai/plugin-creator",
+      "name": "plugin-creator",
+      "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholders you can edit before publishing or testing. Use when Codex needs to create a new local plugin, add optional plugin structure, or generate or update repo-root `.agents/plugins/marketplace.json` entries for plugin ordering and availability metadata.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.system/plugin-creator",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "D",
+      "contentHash": "77d6edbc3e6e2496ad7e7693153b598a859e11a5b8b5a8d817cd26ba913b7cd9"
+    },
+    {
+      "id": "openai/skill-creator",
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.system/skill-creator",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "A",
+      "contentHash": "66b589816149de34af31f2055512aecd6751573ce393afa8ce27bb985d90a42d"
+    },
+    {
+      "id": "openai/skill-installer",
+      "name": "skill-installer",
+      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "source": "codex-official",
+      "repoUrl": "https://github.com/openai/skills.git",
+      "ref": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.system/skill-installer",
+      "stars": 30663,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "value": 30663
+        }
+      ],
+      "agents": [
+        "codex"
+      ],
+      "traits": {
+        "hasScripts": true,
+        "hasHooks": false,
+        "hasMcp": false
+      },
+      "grade": "B",
+      "contentHash": "eb2ec208ae661401ecd034386c3e51d45bfce22931c1ff3e4076150a6b689cd0"
+    }
+  ]
+}
